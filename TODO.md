@@ -468,7 +468,7 @@ function calculerMontant(int $couverts, int $nbJours, int $prixMenu, int $ecartJ
 - [x] Ajouter dans "Nos décisions" : formule de calcul, où est la fonction, comment l'arrondi est fait.
 
 ### Modification de journal
-- [ ] Ligne T5 : hash, cas N2-01 à N2-09 testés, relecture.
+- [x] Ligne T5 : hash, cas N2-01 à N2-09 testés, relecture.
 
 ### Commandes à lancer
 ```bash
@@ -484,10 +484,10 @@ git log --oneline
 ```
 
 ### Tests rapides à faire (minimum T5)
-- [ ] N2-01 base classique -> 60 000 Ar
-- [ ] N2-04 majoration 4 jours -> 33 000 Ar
-- [ ] N2-07 remise 100 repas -> 270 000 Ar
-- [ ] N2-09 majoration+remise+arrondi -> 467 800 Ar
+- [x] N2-01 base classique -> 60 000 Ar
+- [x] N2-04 majoration 4 jours -> 33 000 Ar
+- [x] N2-07 remise 100 repas -> 270 000 Ar
+- [x] N2-09 majoration+remise+arrondi -> 467 800 Ar
 
 ### Commit à faire
 - `T5 : calcul montant R5 R6 R7`

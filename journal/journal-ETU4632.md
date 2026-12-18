@@ -18,7 +18,7 @@ Une ligne par tâche (ou par correction importante).
 | 2026-12-18 | T2 : relecture R1/R2 | 4d4cc7d | N1-01 à N1-14 (relecture) | relecture de code , ok |
 | 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543f | N1-15 à N1-24 | implementation succes |
 | 2026-12-18 | T4 : tests niveau 1 + notes/journaux | 216ab021 | N1-01 à N1-24 vérifiés (tous OK) | test de code du niveau 1 |
-| 2026-12-18 | T5 : calcul du montant R5/R6/R7 | à compléter | N2-01 à N2-09 vérifiés sur la fonction ; R7 : 4 950→5 000, 5 000→5 000, 5 001→5 100 | Implementation de T5 |
+| 2026-12-18 | T5 : calcul du montant R5/R6/R7 | cd5a6cd | N2-01 à N2-09 testés via POST (tous OK) | Relecture du calcul et tests effectuée |
 
 ## Difficultés rencontrées
 
