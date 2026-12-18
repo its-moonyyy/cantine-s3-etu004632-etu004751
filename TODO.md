@@ -171,7 +171,7 @@ composer start
 ### Modification de code
 Fichier : `public/index.php` (ajouter avant `Flight::start()`)
 
-- [ ] Ajouter la route :
+- [x] Ajouter la route :
 ```php
 Flight::route('POST /reserver', function () {
     $pdo = Database::connexion();
@@ -199,7 +199,7 @@ Flight::route('POST /reserver', function () {
     ]);
 });
 ```
-- [ ] Garder la route `GET /` telle quelle.
+- [x] Garder la route `GET /` telle quelle.
 - [ ] S'assurer que le render renvoie toujours les clés : `reservations, menus, message, type, saisie, dateJour`.
 
 ### Modification de NOTES.md
