@@ -1,6 +1,6 @@
 # Journal IA : ETU4632
 
-> Copiez ce fichier dans `journal/` sous le nom `journal-ia-ETU4751.md`.
+> Copiez ce fichier dans `journal/` sous le nom `journal-ia-ETU4632.md`.
 > L'IA est autorisée **à condition d'être déclarée ici**. Un usage non déclaré est sanctionné par une note négative.
 > Aucun usage d'IA ? Écrivez « Aucun usage d'IA » dans la section ci-dessous et gardez le fichier.
 
@@ -13,7 +13,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 | 2026-12-18 | ChatGPT | Test les nouvelles fonctionnalite et creation de fonction calculerMontant() | gardee , satisfesante | revue de la fonction | 7620060
 | 2 | | | | | | |
 
 ## Bilan personnel

@@ -82,15 +82,12 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
-- T1 : route `POST /reserver` créée dans `public/index.php`.
-- T2 : R1 et R2 sont codées dans `public/index.php` (route `POST /reserver`).
-  - R1 : nom trimé (1 à 40 caractères), couverts = chiffres seulement puis entier entre 1 et 50, menu vérifié en base.
-  - R2 : dates réelles `AAAA-MM-JJ` (début, fin, date du jour), fin >= début, durée max 5 jours.
-- T3 : R3 et R4 sont codées dans `public/index.php` (route `POST /reserver`)
-  - R3 : Le premier jour doit tomber au moins 2 jours après la date du jour
-  - R4 : Boucle jour par jour sur toute la période de reservation
-- T5 : R5, R6 et R7 sont calculées par `calculerMontant()` dans `public/index.php`.
-- T6 : R8 est dans `POST /annuler/@id`. Écart = début − date du jour : < 0 refus, 0–2 jours 0 %, 3–6 jours 50 %, 7 jours ou plus 100 %. Un `UPDATE` préparé enregistre l’annulation et le remboursement.
+- T1 : la réservation est traitée par la route `POST /reserver` dans `public/index.php`.
+- T2 : R1 et R2 sont validées dans cette route. R1 vérifie le nom trimé (1 à 40 caractères), les couverts (entier de 1 à 50) et le menu en base. R2 vérifie les dates réelles au format `AAAA-MM-JJ`, l'ordre début/fin et une durée maximale de 5 jours.
+- T3 : R3 compare la date de début à la date du jour reçue (délai minimum de 2 jours). R4 parcourt la période et additionne, pour chaque jour, les couverts des seules réservations confirmées avec `SUM(couverts)`.
+- T5 : la fonction `calculerMontant()` dans `public/index.php` applique dans l'ordre le prix de base, la majoration de 10 % si le délai est de 2 à 4 jours, la remise de 10 % à partir de 100 repas, puis l'arrondi à la centaine supérieure. Les pourcentages utilisent `intdiv` et l'arrondi utilise `intdiv($montant + 99, 100) * 100`.
+- T6 : `POST /annuler/@id` refuse une réservation inconnue, déjà annulée ou commencée. Sinon, un `UPDATE` préparé garde la ligne, passe son statut à `annulee` et enregistre la date et le remboursement : 0 % à 0–2 jours, 50 % à 3–6 jours et 100 % à partir de 7 jours.
+- L'action affiche le résultat avec les variables `$message` et `$type` dans la vue `accueil`. Les dates et l'argent restent des valeurs explicites : le serveur ne lit pas l'horloge et les montants sont des entiers en Ariary.
 
 ---
 
@@ -104,6 +101,6 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 2
 
-1. 
-2. 
-3.
+1. Les nombres à virgule peuvent être imprécis : en PHP, `0.1 + 0.2 == 0.3` vaut `false`. Les Ariary entiers évitent ces erreurs ; les pourcentages se calculent avec `intdiv`.
+2. On annule en changeant le statut pour garder l'historique et les informations de remboursement. La réservation annulée ne compte plus dans la disponibilité.
+3. La date fournie rend les tests reproductibles et permet de choisir la date utilisée, sans dépendre de l'horloge du serveur.

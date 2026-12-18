@@ -580,16 +580,16 @@ git log --oneline
 ## 12) T7 — Tests niveau 2 + questions N2
 
 ### Modification de code
-- [ ] Corriger bugs éventuels (si besoin).
+- [x] Corriger bugs éventuels (si besoin).
 
 ### Modification de NOTES.md
-- [ ] Remplir "Niveau 2 - question 1" (entiers vs floats, `0.1 + 0.2`).
-- [ ] Remplir "Niveau 2 - question 2" (pourquoi annuler et pas supprimer).
-- [ ] Remplir "Niveau 2 - question 3" (date du jour en paramètre).
-- [ ] Vérifier que "Nos décisions" est propre et clair.
+- [x] Remplir "Niveau 2 - question 1" (entiers vs floats, `0.1 + 0.2`).
+- [x] Remplir "Niveau 2 - question 2" (pourquoi annuler et pas supprimer).
+- [x] Remplir "Niveau 2 - question 3" (date du jour en paramètre).
+- [x] Vérifier que "Nos décisions" est propre et clair.
 
 ### Modification de journal
-- [ ] Lignes T5-T7 complètes (hash, jeux d'essai, relecture croisée).
+- [x] Lignes T5-T7 complètes (hash, jeux d'essai, relecture croisée).
 
 ### Commandes à lancer
 ```bash
