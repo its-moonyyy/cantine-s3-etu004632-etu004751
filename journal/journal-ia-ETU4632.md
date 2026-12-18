@@ -13,8 +13,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-18 | ChatGPT | Test les nouvelles fonctionnalite et creation de fonction calculerMontant() | gardee , satisfesante | revue de la fonction | 7620060
-| 2 | | | | | | |
+| 1 | 2026-12-18 | ChatGPT | Tests des nouvelles fonctionnalités et création de `calculerMontant()` | Réponse gardée après relecture | Revue de la fonction et tests HTTP N2-01 à N2-09 | cd5a6cd, 7620060 |
 
 ## Bilan personnel
 

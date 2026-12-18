@@ -550,7 +550,7 @@ $stmt->execute([
 - [x] Ajouter dans "Nos décisions" : règle R8, calcul écart, update SQL.
 
 ### Modification de journal
-- [ ] Ligne T6 : hash, cas N2-10 à N2-19 testés, relecture (hash à ajouter après commit).
+- [x] Ligne T6 : hash, cas N2-10 à N2-19 testés, relecture.
 
 ### Commandes à lancer
 ```bash
@@ -622,12 +622,12 @@ git log --oneline
 ## 13) T8 — Journaux, tag niveau-2, vérification finale
 
 ### Modification de code
-- [ ] Aucune (normalement). Seulement si bug final.
+- [x] Aucune modification T8 (aucun bug final trouvé).
 
 ### Modification de NOTES.md
-- [ ] Vérifier noms/prénoms/numéros étudiant.
-- [ ] Vérifier lien dépôt.
-- [ ] Vérifier réponses N1 + N2 complètes.
+- [x] Vérifier noms/prénoms/numéros étudiant.
+- [x] Vérifier lien dépôt.
+- [x] Vérifier réponses N1 + N2 complètes.
 
 ### Modification de journal
 Créer les fichiers depuis les modèles (si pas déjà fait) :
@@ -639,10 +639,10 @@ cp modeles/journal-modele.md journal/journal-ETU<numero-B>.md
 cp modeles/journal-ia-modele.md journal/journal-ia-ETU<numero-B>.md
 ```
 
-- [ ] Remplir les 4 journaux.
-- [ ] Chaque journal travail : tâches, hash, jeux d'essai, relecture croisée.
-- [ ] Chaque journal IA : usages déclarés OU "Aucun usage d'IA".
-- [ ] Vérifier que les hash correspondent à `git log --oneline`.
+- [x] Remplir les 4 journaux.
+- [x] Chaque journal travail : tâches, hash, jeux d'essai, relecture croisée.
+- [x] Chaque journal IA : usages déclarés OU "Aucun usage d'IA".
+- [x] Vérifier que les hash correspondent à `git log --oneline`.
 
 ### Commandes à lancer
 ```bash
@@ -667,12 +667,12 @@ git tag -l
 ```
 
 ### Vérification manuelle finale
-- [ ] Ouvrir le dépôt en navigation privée (public visible).
-- [ ] 1er commit = `Projet de départ`.
-- [ ] Commits des 2 étudiants visibles.
-- [ ] Tags `niveau-1` et `niveau-2` visibles.
-- [ ] `journal/` contient 4 fichiers.
-- [ ] `NOTES.md` rempli.
+- [x] Dépôt public vérifié sans authentification (HTTP 200).
+- [x] 1er commit = `projet de départ`.
+- [x] Commits des 2 étudiants visibles.
+- [ ] Tags `niveau-1` et `niveau-2` visibles (vérifier après création de `niveau-2`).
+- [x] `journal/` contient 4 fichiers.
+- [x] `NOTES.md` rempli.
 
 ### Commit à faire
 - `T8 : journaux et notes finales`

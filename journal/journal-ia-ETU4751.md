@@ -13,8 +13,8 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
+| 1 | 2026-12-18 | ChatGPT | Aide pour structurer les fonctions à partir des prototypes fournis | Réponse adaptée au projet | Relecture et tests du calcul du montant | cd5a6cd |
+| 2 | 2026-12-18 | OpenCode (assistant IA) | Aide à l’implémentation et aux tests de R8, puis vérification des journaux | Réponses vérifiées et adaptées | `php -l` et tests HTTP N2-10 à N2-19 (10/10) | edb5d47 |
 
 ## Bilan personnel
 
