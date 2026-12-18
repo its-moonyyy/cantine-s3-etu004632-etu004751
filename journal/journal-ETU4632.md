@@ -26,6 +26,11 @@ Une ligne par tâche (ou par correction importante).
 
 (Un problème, la cause trouvée, la solution.)
 
+- Vérifier la disponibilité jour par jour. Il fallait additionner les couverts des réservations confirmées pour chaque jour demandé et ignorer les réservations annulées. La vérification des cas N1-15 à N1-24 a permis de confirmer le comportement.
+- Calculer le montant et l’arrondi sans nombres à virgule. Il fallait appliquer majoration et remise dans le bon ordre, puis arrondir à la centaine supérieure. Les cas N2-01 à N2-09 ont permis de vérifier les résultats.
+
 ## Apprentissages
 
 (Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
+
+- j'ai appris a travaille en equipe sur git et de ne pas modifier les memes fichiers pour ne pas avoir de conflit
