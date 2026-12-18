@@ -115,13 +115,75 @@ Flight::route('POST /reserver', function () {
         return;
     }
 
-    // TODO T3 / T5 : contrôles R3..R4 puis calcul montant
+    // R3 : le premier repas doit être prévu au moins deux jours à l'avance.
+    $jour = new DateTime($dateJour);
+    $debut = new DateTime($dateDebut);
+    $ecartDebut = (int) $jour->diff($debut)->format('%r%a');
+
+    if ($ecartDebut < 2) {
+        Flight::render('accueil', [
+            'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+            'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+            'message' => 'R3 : le premier jour doit être prévu au moins 2 jours après la date du jour',
+            'type' => 'erreur',
+            'saisie' => $donnees,
+            'dateJour' => $dateJour,
+        ]);
+        return;
+    }
+
+    // R4 : vérifier la capacité pour chaque jour, en excluant les annulations.
+    $stmtDisponibilite = $pdo->prepare(
+        "SELECT COALESCE(SUM(couverts), 0)
+         FROM reservations
+         WHERE statut = 'confirmee'
+           AND date_debut <= :jour
+           AND date_fin >= :jour"
+    );
+    $jourCourant = clone $debut;
+    while ($jourCourant <= $fin) {
+        $jourTexte = $jourCourant->format('Y-m-d');
+        $stmtDisponibilite->execute([':jour' => $jourTexte]);
+        $deja = (int) $stmtDisponibilite->fetchColumn();
+
+        if ($deja + $couvertsNombre > 120) {
+            Flight::render('accueil', [
+                'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+                'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+                'message' => 'R4 : capacité dépassée le ' . $jourTexte . ' (maximum 120 couverts par jour)',
+                'type' => 'erreur',
+                'saisie' => $donnees,
+                'dateJour' => $dateJour,
+            ]);
+            return;
+        }
+
+        $jourCourant->modify('+1 day');
+    }
+
+    // En T3, le montant reste à 0 ; il sera calculé en T5.
+    $stmtInsertion = $pdo->prepare(
+        "INSERT INTO reservations
+            (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation, date_annulation, remboursement)
+         VALUES
+            (:client, :menu, :couverts, :date_debut, :date_fin, :montant, 'confirmee', :date_reservation, NULL, 0)"
+    );
+    $stmtInsertion->execute([
+        ':client' => $client,
+        ':menu' => $menu,
+        ':couverts' => $couvertsNombre,
+        ':date_debut' => $dateDebut,
+        ':date_fin' => $dateFin,
+        ':montant' => 0,
+        ':date_reservation' => $dateJour,
+    ]);
+
     Flight::render('accueil', [
         'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
         'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
-        'message' => 'R3 : TODO - contrôles à implémenter',
-        'type' => 'erreur',
-        'saisie' => $donnees,
+        'message' => 'Réservation confirmée avec succès.',
+        'type' => 'succes',
+        'saisie' => [],
         'dateJour' => $dateJour,
     ]);
 });
