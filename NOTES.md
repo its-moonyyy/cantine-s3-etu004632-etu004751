@@ -89,7 +89,8 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 - T3 : R3 et R4 sont codées dans `public/index.php` (route `POST /reserver`)
   - R3 : Le premier jour doit tomber au moins 2 jours après la date du jour
   - R4 : Boucle jour par jour sur toute la période de reservation
-- T5 : R5, R6 et R7 sont calculées par `calculerMontant()` dans `public/index.php` dans la categorie utilitaire
+- T5 : R5, R6 et R7 sont calculées par `calculerMontant()` dans `public/index.php`.
+- T6 : R8 est dans `POST /annuler/@id`. Écart = début − date du jour : < 0 refus, 0–2 jours 0 %, 3–6 jours 50 %, 7 jours ou plus 100 %. Un `UPDATE` préparé enregistre l’annulation et le remboursement.
 
 ---
 

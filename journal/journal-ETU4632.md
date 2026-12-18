@@ -19,6 +19,7 @@ Une ligne par tâche (ou par correction importante).
 | 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543f | N1-15 à N1-24 | implementation succes |
 | 2026-12-18 | T4 : tests niveau 1 + notes/journaux | 216ab021 | N1-01 à N1-24 vérifiés (tous OK) | test de code du niveau 1 |
 | 2026-12-18 | T5 : calcul du montant R5/R6/R7 | cd5a6cd | N2-01 à N2-09 testés via POST (tous OK) | Relecture du calcul et tests effectuée |
+| 2026-12-18 | T6 : relecture R8 | — (pas encore commité) | N2-10 à N2-19 testés via POST (10/10 OK) | Relecture croisée humaine à confirmer |
 
 ## Difficultés rencontrées
 

@@ -499,7 +499,7 @@ git log --oneline
 ### Modification de code
 Fichier : `public/index.php`
 
-- [ ] Ajouter la route :
+- [x] Ajouter la route :
 ```php
 Flight::route('POST /annuler/@id', function (string $id) {
     $pdo = Database::connexion();
@@ -520,18 +520,18 @@ Flight::route('POST /annuler/@id', function (string $id) {
 ```
 
 #### R8 à coder
-- [ ] Réservation inconnue => `R8 : réservation inconnue`.
-- [ ] Déjà annulée => `R8 : réservation déjà annulée`.
-- [ ] Écart = jours entre `date_jour` et `date_debut` de la réservation.
+- [x] Réservation inconnue => `R8 : réservation inconnue`.
+- [x] Déjà annulée => `R8 : réservation déjà annulée`.
+- [x] Écart = jours entre `date_jour` et `date_debut` de la réservation.
   - `< 0` (déjà commencée) => refus `R8 : ...`
   - `0..2` => 0%
   - `3..6` => 50%
   - `>=7` => 100%
-- [ ] Remboursement entier :
+- [x] Remboursement entier :
 ```php
 $remboursement = intdiv((int) $reservation['montant'] * $pourcentage, 100);
 ```
-- [ ] UPDATE préparé :
+- [x] UPDATE préparé :
 ```php
 $stmt = $pdo->prepare(
     "UPDATE reservations
@@ -544,13 +544,13 @@ $stmt->execute([
     ':id' => $id,
 ]);
 ```
-- [ ] Message succès avec montant remboursé.
+- [x] Message succès avec montant remboursé.
 
 ### Modification de NOTES.md
-- [ ] Ajouter dans "Nos décisions" : règle R8, calcul écart, update SQL.
+- [x] Ajouter dans "Nos décisions" : règle R8, calcul écart, update SQL.
 
 ### Modification de journal
-- [ ] Ligne T6 : hash, cas N2-10 à N2-19 testés, relecture.
+- [ ] Ligne T6 : hash, cas N2-10 à N2-19 testés, relecture (hash à ajouter après commit).
 
 ### Commandes à lancer
 ```bash
@@ -566,11 +566,11 @@ git log --oneline
 ```
 
 ### Tests rapides à faire (minimum T6)
-- [ ] N2-10 résa 1, 2026-03-02 -> 648 000 Ar
-- [ ] N2-15 résa 3, J-2 -> 0 Ar
-- [ ] N2-17 résa 5 commencée -> refus R8
-- [ ] N2-18 résa 4 déjà annulée -> refus R8
-- [ ] N2-19 résa 99 inconnue -> refus R8
+- [x] N2-10 résa 1, 2026-03-02 -> 648 000 Ar
+- [x] N2-15 résa 3, J-2 -> 0 Ar
+- [x] N2-17 résa 5 commencée -> refus R8
+- [x] N2-18 résa 4 déjà annulée -> refus R8
+- [x] N2-19 résa 99 inconnue -> refus R8
 
 ### Commit à faire
 - `T6 : annulation R8`

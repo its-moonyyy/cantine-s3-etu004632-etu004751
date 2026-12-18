@@ -19,6 +19,7 @@ Une ligne par tâche (ou par correction importante).
 | 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543 | N1-15 à N1-24 | A relit le code de B |
 | 2026-12-18 | T4 : tests niveau 1 + notes/journaux | 216ab02 | N1-01 à N1-24 vérifiés (tous OK) | A teste B / B teste A |
 | 2026-12-18 | T5 : relecture calcul R5/R6/R7 | cd5a6cd | N2-01 à N2-09 testés via POST (tous OK) | Calcul relu, montants conformes |
+| 2026-12-18 | T6 : route d’annulation R8 | — (pas encore commité) | N2-10 à N2-19 testés via POST (10/10 OK) | Relecture technique faite ; validation croisée B à confirmer |
 
 ## Difficultés rencontrées
 
