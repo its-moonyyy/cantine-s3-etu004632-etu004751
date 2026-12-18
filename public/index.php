@@ -6,6 +6,27 @@ require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
 
+// ── utilitaire ───────────────────────────────────────────────────────────────────────────
+// fonction de calcul pour R5-R6-R7
+function calculerMontant(int $couverts, int $nbJours, int $prixMenu, int $ecartJours): int
+{
+    $repas = $couverts * $nbJours;
+    $base = $repas * $prixMenu;
+
+    // R5 : majoration express de 10 % si le délai est de 2 à 4 jours.
+    $majoration = ($ecartJours >= 2 && $ecartJours <= 4)
+        ? intdiv($base * 10, 100)
+        : 0;
+    $apresMajoration = $base + $majoration;
+
+    // R6 : remise de 10 % à partir de 100 repas.
+    $remise = ($repas >= 100) ? intdiv($apresMajoration * 10, 100) : 0;
+    $apresRemise = $apresMajoration - $remise;
+
+    // R7 : arrondir à la centaine supérieure sans changer une centaine exacte.
+    return intdiv($apresRemise + 99, 100) * 100;
+}
+
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
 // ── accueil ───────────────────────────────────────────────────────────────────────────
@@ -161,7 +182,15 @@ Flight::route('POST /reserver', function () {
         $jourCourant->modify('+1 day');
     }
 
-    // En T3, le montant reste à 0 ; il sera calculé en T5.
+    // R5 à R7 : calcul du prix avec le nombre de jours inclusif.
+    $ecartJours = (int) $jour->diff($debut)->format('%r%a');
+    $montant = calculerMontant(
+        $couvertsNombre,
+        $nbJours,
+        (int) $prixMenu,
+        $ecartJours
+    );
+
     $stmtInsertion = $pdo->prepare(
         "INSERT INTO reservations
             (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation, date_annulation, remboursement)
@@ -174,14 +203,15 @@ Flight::route('POST /reserver', function () {
         ':couverts' => $couvertsNombre,
         ':date_debut' => $dateDebut,
         ':date_fin' => $dateFin,
-        ':montant' => 0,
+        ':montant' => $montant,
         ':date_reservation' => $dateJour,
     ]);
 
     Flight::render('accueil', [
         'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
         'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
-        'message' => 'Réservation confirmée avec succès.',
+        'message' => 'Réservation confirmée avec succès. Montant : '
+            . number_format($montant, 0, '', ' ') . ' Ar.',
         'type' => 'succes',
         'saisie' => [],
         'dateJour' => $dateJour,

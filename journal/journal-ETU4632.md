@@ -14,10 +14,11 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 | T1 : relecture code T1 | 5c2ef218 | T1 (affichage/POST) | B a relu le code de A, code fonctionnel |
-| 2026-12-18 | T2 : relecture R1/R2 | 4d4cc7d | N1-01 à N1-14 (relecture) | B relit le code de A |
-| 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543f | N1-15 à N1-24 | A relit le code de B |
-| 2026-12-18 | T4 : tests niveau 1 + notes/journaux | à compléter | N1-01 à N1-24 vérifiés (tous OK) | B teste A / A teste B |
+| 2026-12-18 | T1 : relecture code T1 | 5c2ef218 | T1 (affichage/POST) | relecture de code , ok |
+| 2026-12-18 | T2 : relecture R1/R2 | 4d4cc7d | N1-01 à N1-14 (relecture) | relecture de code , ok |
+| 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543f | N1-15 à N1-24 | implementation succes |
+| 2026-12-18 | T4 : tests niveau 1 + notes/journaux | 216ab021 | N1-01 à N1-24 vérifiés (tous OK) | test de code du niveau 1 |
+| 2026-12-18 | T5 : calcul du montant R5/R6/R7 | à compléter | N2-01 à N2-09 vérifiés sur la fonction ; R7 : 4 950→5 000, 5 000→5 000, 5 001→5 100 | Implementation de T5 |
 
 ## Difficultés rencontrées
 

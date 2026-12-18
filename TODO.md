@@ -381,18 +381,18 @@ git log --oneline
 ## 9) T4 — Tests niveau 1 + questions N1 + tag niveau-1
 
 ### Modification de code
-- [ ] Corriger les bugs trouvés pendant les tests (petits commits de correction si besoin).
+- [x] Corriger les bugs trouvés pendant les tests (petits commits de correction si besoin).
 
 ### Modification de NOTES.md
-- [ ] Remplir "Niveau 1 - question 1" (pourquoi pas seulement contrôles navigateur).
-- [ ] Remplir "Niveau 1 - question 2" (où la règle "annulée ne compte pas" est appliquée).
-- [ ] Remplir "Niveau 1 - question 3" (ordre des règles + exemple de 2 règles violées).
-- [ ] Compléter "Nos décisions" si besoin.
+- [x] Remplir "Niveau 1 - question 1" (pourquoi pas seulement contrôles navigateur).
+- [x] Remplir "Niveau 1 - question 2" (où la règle "annulée ne compte pas" est appliquée).
+- [x] Remplir "Niveau 1 - question 3" (ordre des règles + exemple de 2 règles violées).
+- [x] Compléter "Nos décisions" si besoin.
 
 ### Modification de journal
-- [ ] Remplir les lignes T1-T4 dans le journal de chaque étudiant.
-- [ ] Ajouter la relecture croisée (A a testé le code de B / B a testé le code de A).
-- [ ] Mettre les numéros de jeux d'essai vérifiés.
+- [x] Remplir les lignes T1-T4 dans le journal de chaque étudiant.
+- [x] Ajouter la relecture croisée (A a testé le code de B / B a testé le code de A).
+- [x] Mettre les numéros de jeux d'essai vérifiés.
 
 ### Commandes à lancer
 ```bash
@@ -456,16 +456,16 @@ function calculerMontant(int $couverts, int $nbJours, int $prixMenu, int $ecartJ
 }
 ```
 
-- [ ] Vérifier R7 avec les 3 valeurs du sujet : 4950->5000, 5000->5000, 5001->5100.
-- [ ] Dans `POST /reserver`, calculer le montant avant INSERT.
-- [ ] Récupérer le prix du menu depuis la DB (déjà fait en R1).
-- [ ] Calculer `nbJours` inclusif.
-- [ ] Calculer `ecartJours` entre `date_jour` et `date_debut`.
-- [ ] Remplacer `montant = 0` par le montant calculé.
-- [ ] Mettre le montant dans le message de succès.
+- [x] Vérifier R7 avec les 3 valeurs du sujet : 4950->5000, 5000->5000, 5001->5100.
+- [x] Dans `POST /reserver`, calculer le montant avant INSERT.
+- [x] Récupérer le prix du menu depuis la DB (déjà fait en R1).
+- [x] Calculer `nbJours` inclusif.
+- [x] Calculer `ecartJours` entre `date_jour` et `date_debut`.
+- [x] Remplacer `montant = 0` par le montant calculé.
+- [x] Mettre le montant dans le message de succès.
 
 ### Modification de NOTES.md
-- [ ] Ajouter dans "Nos décisions" : formule de calcul, où est la fonction, comment l'arrondi est fait.
+- [x] Ajouter dans "Nos décisions" : formule de calcul, où est la fonction, comment l'arrondi est fait.
 
 ### Modification de journal
 - [ ] Ligne T5 : hash, cas N2-01 à N2-09 testés, relecture.
