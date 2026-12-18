@@ -282,13 +282,13 @@ git log --oneline
 ```
 
 ### Tests rapides à faire (minimum T2)
-- [ ] N1-01 nom vide -> R1
-- [ ] N1-06 couverts abc -> R1
-- [ ] N1-08 menu inconnu -> R1
-- [ ] N1-10 fin avant début -> R2
-- [ ] N1-11 2026-02-30 -> R2
-- [ ] N1-13 6 jours -> R2
-- [ ] N1-14 5 jours -> accepté (si R3/R4 pas encore bloquants, adapter le test)
+- [x] N1-01 nom vide -> R1
+- [x] N1-06 couverts abc -> R1
+- [x] N1-08 menu inconnu -> R1
+- [x] N1-10 fin avant début -> R2
+- [x] N1-11 2026-02-30 -> R2
+- [x] N1-13 6 jours -> R2
+- [x] N1-14 5 jours -> accepté (si R3/R4 pas encore bloquants, adapter le test)
 
 ### Commit à faire
 - `T2 : validation R1 et R2`
