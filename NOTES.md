@@ -82,7 +82,11 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
-- “T1 : route POST /reserver creee dans public/index.php, rendu de la page via Flight::render"
+- T1 : route `POST /reserver` créée dans `public/index.php`.
+- T2 : R1 et R2 sont codées dans `public/index.php` (route `POST /reserver`).
+- R1 : nom trimé (1 à 40 caractères), couverts = chiffres seulement puis entier entre 1 et 50, menu vérifié en base.
+- R2 : dates réelles `AAAA-MM-JJ` (début, fin, date du jour), fin >= début, durée max 5 jours.
+- Si erreur : message `R1 : ...` ou `R2 : ...`, saisie gardée, rien enregistré.
 
 ---
 

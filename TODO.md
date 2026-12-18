@@ -234,40 +234,40 @@ git log --oneline
 Fichier : `public/index.php` (dans `POST /reserver`)
 
 #### R1 à coder
-- [ ] `client` trimé ; longueur 1 à 40 sinon refus.
-- [ ] `couverts` : entier strict 1 à 50.
+- [x] `client` trimé ; longueur 1 à 40 sinon refus.
+- [x] `couverts` : entier strict 1 à 50.
   - accepter seulement chiffres (ex: regex `^[0-9]+$`) puis convertir en int.
   - refuser `0`, `51`, `abc`, `12,5`.
-- [ ] `menu` existe en base :
+- [x] `menu` existe en base :
 ```php
 $stmt = $pdo->prepare('SELECT prix FROM menus WHERE code = :code');
 $stmt->execute([':code' => $menu]);
 $prixMenu = $stmt->fetchColumn();
 if ($prixMenu === false) { /* R1 */ }
 ```
-- [ ] Si erreur R1 : render avec `message` qui commence par `R1 : ...`, `type='erreur'`, `saisie=$donnees`, pas d'INSERT.
+- [x] Si erreur R1 : render avec `message` qui commence par `R1 : ...`, `type='erreur'`, `saisie=$donnees`, pas d'INSERT.
 
 #### R2 à coder
-- [ ] Vérifier date valide `AAAA-MM-JJ` réelle :
+- [x] Vérifier date valide `AAAA-MM-JJ` réelle :
 ```php
 $d = DateTime::createFromFormat('!Y-m-d', $dateDebut);
 $ok = $d !== false && $d->format('Y-m-d') === $dateDebut;
 ```
-- [ ] Même chose pour `date_fin` (et idéalement `date_jour`).
-- [ ] `date_fin >= date_debut`.
-- [ ] Durée <= 5 jours (inclusif). Exemple : début 10, fin 14 = 5 jours.
+- [x] Même chose pour `date_fin` (et idéalement `date_jour`).
+- [x] `date_fin >= date_debut`.
+- [x] Durée <= 5 jours (inclusif). Exemple : début 10, fin 14 = 5 jours.
 ```php
 $debut = new DateTime($dateDebut);
 $fin = new DateTime($dateFin);
 $nbJours = (int) $debut->diff($fin)->format('%r%a') + 1;
 ```
-- [ ] Si erreur R2 : message commence par `R2 : ...`.
+- [x] Si erreur R2 : message commence par `R2 : ...`.
 
 ### Modification de NOTES.md
-- [ ] Ajouter dans "Nos décisions" : où est codée R1/R2 (dans POST /reserver) et comment les couverts sont validés.
+- [x] Ajouter dans "Nos décisions" : où est codée R1/R2 (dans POST /reserver) et comment les couverts sont validés.
 
 ### Modification de journal
-- [ ] Ligne T2 : date, hash, cas N1 testés, qui a relu.
+- [x] Ligne T2 : date, hash, cas N1 testés, qui a relu.
 
 ### Commandes à lancer
 ```bash
