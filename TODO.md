@@ -670,7 +670,7 @@ git tag -l
 - [x] Dépôt public vérifié sans authentification (HTTP 200).
 - [x] 1er commit = `projet de départ`.
 - [x] Commits des 2 étudiants visibles.
-- [ ] Tags `niveau-1` et `niveau-2` visibles (vérifier après création de `niveau-2`).
+- [x] Tags `niveau-1` et `niveau-2` visibles sur le dépôt.
 - [x] `journal/` contient 4 fichiers.
 - [x] `NOTES.md` rempli.
 
