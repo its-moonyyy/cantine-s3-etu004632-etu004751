@@ -14,7 +14,7 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 | Route POST /reserver |  | | |
+| 2026-12-18 | Route POST /reserver | e735144f | | |
 | 2026-12-18 | | | | |
 | 2026-12-18 | | | | |
 

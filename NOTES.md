@@ -5,7 +5,7 @@
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
 | Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant B | RABARIJAONA Andrianjo Fanaja | ETU4632 | |
 
 Adresse du dépôt public : 
 
@@ -82,6 +82,8 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
+- “T1 : route POST /reserver creee dans public/index.php, rendu de la page via Flight::render"
+
 ---
 
 ## Réponses aux questions de réflexion
@@ -96,4 +98,4 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 1. 
 2. 
-3. 
+3.

@@ -200,14 +200,14 @@ Flight::route('POST /reserver', function () {
 });
 ```
 - [x] Garder la route `GET /` telle quelle.
-- [ ] S'assurer que le render renvoie toujours les clés : `reservations, menus, message, type, saisie, dateJour`.
+- [x] S'assurer que le render renvoie toujours les clés : `reservations, menus, message, type, saisie, dateJour`.
 
 ### Modification de NOTES.md
-- [ ] Ajouter dans "Nos décisions" : "T1 : route POST /reserver créée dans public/index.php, rendu de la page via Flight::render".
+- [x] Ajouter dans "Nos décisions" : "T1 : route POST /reserver créée dans public/index.php, rendu de la page via Flight::render".
 
 ### Modification de journal
-- [ ] Créer vos journaux à partir des modèles (voir étape journaux) puis ajouter la ligne T1.
-- [ ] Noter le hash du commit T1 après coup.
+- [x] Créer vos journaux à partir des modèles (voir étape journaux) puis ajouter la ligne T1.
+- [x] Noter le hash du commit T1 après coup.
 
 ### Commandes à lancer
 ```bash
