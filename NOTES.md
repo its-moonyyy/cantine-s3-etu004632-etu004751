@@ -84,10 +84,11 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 - T1 : route `POST /reserver` créée dans `public/index.php`.
 - T2 : R1 et R2 sont codées dans `public/index.php` (route `POST /reserver`).
-- R1 : nom trimé (1 à 40 caractères), couverts = chiffres seulement puis entier entre 1 et 50, menu vérifié en base.
-- R2 : dates réelles `AAAA-MM-JJ` (début, fin, date du jour), fin >= début, durée max 5 jours.
-- T3 : R3 et R4 sont codées dans `public/index.php` (route `POST /reserver`). R4 utilise une requête `SUM(couverts)` limitée aux réservations confirmées, répétée dans une boucle jour par jour sur toute la période.
-- Si erreur : message `R1 : ...` ou `R2 : ...`, saisie gardée, rien enregistré.
+  - R1 : nom trimé (1 à 40 caractères), couverts = chiffres seulement puis entier entre 1 et 50, menu vérifié en base.
+  - R2 : dates réelles `AAAA-MM-JJ` (début, fin, date du jour), fin >= début, durée max 5 jours.
+- T3 : R3 et R4 sont codées dans `public/index.php` (route `POST /reserver`)
+  - R3 : Le premier jour doit tomber au moins 2 jours après la date du jour
+  - R4 : Boucle jour par jour sur toute la période de reservation
 
 ---
 

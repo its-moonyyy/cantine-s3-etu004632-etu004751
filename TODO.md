@@ -301,18 +301,18 @@ git log --oneline
 Fichier : `public/index.php` (ou fonction dans `src/`)
 
 #### R3 à coder
-- [ ] Écart entre `date_jour` et `date_debut` :
+- [x] Écart entre `date_jour` et `date_debut` :
 ```php
 $jour = new DateTime($dateJour);
 $debut = new DateTime($dateDebut);
 $ecartDebut = (int) $jour->diff($debut)->format('%r%a');
 ```
-- [ ] Si `$ecartDebut < 2` => refus `R3 : ...` (0 = jour même, 1 = demain).
-- [ ] Si `$ecartDebut >= 2` => OK.
+- [x] Si `$ecartDebut < 2` => refus `R3 : ...` (0 = jour même, 1 = demain).
+- [x] Si `$ecartDebut >= 2` => OK.
 
 #### R4 à coder
-- [ ] Boucler sur chaque jour de la période demandée.
-- [ ] Pour chaque jour, calculer les couverts déjà réservés confirmés qui couvrent ce jour :
+- [x] Boucler sur chaque jour de la période demandée.
+- [x] Pour chaque jour, calculer les couverts déjà réservés confirmés qui couvrent ce jour :
 ```php
 $stmt = $pdo->prepare(
     "SELECT COALESCE(SUM(couverts), 0)
@@ -324,12 +324,12 @@ $stmt = $pdo->prepare(
 $stmt->execute([':jour' => $jourCourant]);
 $deja = (int) $stmt->fetchColumn();
 ```
-- [ ] Vérifier : `$deja + $couvertsDemandes <= 120`.
-- [ ] Si un jour dépasse => refus `R4 : ...` (toute la demande refusée).
-- [ ] Ne compter **que** `confirmee` (les annulées ne comptent pas).
+- [x] Vérifier : `$deja + $couvertsDemandes <= 120`.
+- [x] Si un jour dépasse => refus `R4 : ...` (toute la demande refusée).
+- [x] Ne compter **que** `confirmee` (les annulées ne comptent pas).
 
 #### Succès niveau 1 (si pas encore R5-R7)
-- [ ] INSERT préparé :
+- [x] INSERT préparé :
 ```php
 $stmt = $pdo->prepare(
     "INSERT INTO reservations (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation, date_annulation, remboursement)
@@ -345,13 +345,13 @@ $stmt->execute([
     ':date_reservation' => $dateJour,
 ]);
 ```
-- [ ] Après INSERT : re-render avec message succès.
+- [x] Après INSERT : re-render avec message succès.
 
 ### Modification de NOTES.md
-- [ ] Ajouter dans "Nos décisions" : où est codée R4 (requête SUM sur confirmées, boucle jour par jour).
+- [x] Ajouter dans "Nos décisions" : où est codée R4 (requête SUM sur confirmées, boucle jour par jour).
 
 ### Modification de journal
-- [ ] Ligne T3 : hash, cas N1-15 à N1-24 testés, relecture.
+- [x] Ligne T3 : hash, cas N1-15 à N1-24 testés, relecture.
 
 ### Commandes à lancer
 ```bash
