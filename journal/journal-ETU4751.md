@@ -15,7 +15,7 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 | Route POST /reserver | e735144f | | |
-| 2026-12-18 | T2 : validation R1/R2 (POST /reserver) | à committer | N1-01 à N1-14 (R1+R2 cas principaux) | B (ETU4632) à relire |
+| 2026-12-18 | T2 : validation R1/R2 | 4d4cc7d | N1-01 à N1-14 (R1+R2 cas principaux) | B relecture |
 | 2026-12-18 | | | | |
 
 ## Difficultés rencontrées

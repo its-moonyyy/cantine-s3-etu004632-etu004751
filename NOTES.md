@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | RABARIJAONA Andrianjo Fanaja | ETU4632 | |
+| Étudiant A | RAKOTOMALALA Itso Hasiniavo Miriaka | ETU4751 | its-moonyyy |
+| Étudiant B | RABARIJAONA Andrianjo Fanaja | ETU4632 | Lukato0 |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/its-moonyyy/cantine-s3-etu004632-etu004751.git
 
 ---
 

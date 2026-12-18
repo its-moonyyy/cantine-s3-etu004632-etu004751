@@ -366,12 +366,12 @@ git log --oneline
 ```
 
 ### Tests rapides à faire (minimum T3)
-- [ ] N1-15 début jour même -> R3
-- [ ] N1-17 début dans 2 jours -> accepté
-- [ ] N1-18 110+10=120 -> accepté
-- [ ] N1-19 110+11=121 -> R4
-- [ ] N1-22 annulée ignorée -> accepté
-- [ ] N1-23 chevauchement période -> R4
+- [x] N1-15 début jour même -> R3
+- [x] N1-17 début dans 2 jours -> accepté
+- [x] N1-18 110+10=120 -> accepté
+- [x] N1-19 110+11=121 -> R4
+- [x] N1-22 annulée ignorée -> accepté
+- [x] N1-23 chevauchement période -> R4
 
 ### Commit à faire
 - `T3 : délai R3 et disponibilité R4`
