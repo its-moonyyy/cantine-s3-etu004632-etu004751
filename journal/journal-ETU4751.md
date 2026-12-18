@@ -14,9 +14,10 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 | Route POST /reserver | e735144f | | |
-| 2026-12-18 | T2 : validation R1/R2 | 4d4cc7d | N1-01 à N1-14 (R1+R2 cas principaux) | B relecture |
-| 2026-12-18 | | | | |
+| 2026-12-18 | T1 : route POST /reserver | e735144f | Affichage page / POST répond | Relecture B (commit 5c2ef21) |
+| 2026-12-18 | T2 : validation R1/R2 | 4d4cc7d | N1-01 à N1-14 (R1/R2) | Relecture B à confirmer |
+| 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543 | N1-15 à N1-24 | A relit le code de B |
+| 2026-12-18 | T4 : tests niveau 1 + notes/journaux | à compléter | N1-01 à N1-24 vérifiés (tous OK) | A teste B / B teste A |
 
 ## Difficultés rencontrées
 

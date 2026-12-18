@@ -14,8 +14,10 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026912-18 | Relecture code T1 | 5c2ef218 | T1 | Code fonctionnel |
-| 2026912-18 | T3 | cff9543f | T3 | Ajout T3 check date et stock disponible |
+| 2026-12-18 | T1 : relecture code T1 | 5c2ef218 | T1 (affichage/POST) | B a relu le code de A, code fonctionnel |
+| 2026-12-18 | T2 : relecture R1/R2 | 4d4cc7d | N1-01 à N1-14 (relecture) | B relit le code de A |
+| 2026-12-18 | T3 : R3 délai / R4 disponibilité | cff9543f | N1-15 à N1-24 | A relit le code de B |
+| 2026-12-18 | T4 : tests niveau 1 + notes/journaux | à compléter | N1-01 à N1-24 vérifiés (tous OK) | B teste A / A teste B |
 
 ## Difficultés rencontrées
 

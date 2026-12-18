@@ -96,9 +96,9 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Les contrôles du navigateur peuvent être contournés (modifier la page ou envoyer la requête autrement). Il faut donc vérifier les données sur le serveur.
+2. Cette règle doit être appliquée dans R4 (`POST /reserver`) : on compte seulement les réservations avec `statut = 'confirmee'`. Si on l'oublie, une réservation annulée bloque encore des places.
+3. L'ordre fixe évite des messages différents pour la même erreur. Exemple : nom vide et date `10/04/2026` -> R1 et R2 sont violées, mais on affiche R1 car R1 est vérifié avant R2.
 
 ### Niveau 2
 
