@@ -22,10 +22,17 @@ Une ligne par tâche (ou par correction importante).
 | 2026-12-18 | T6 : route d’annulation R8 | edb5d47 | N2-10 à N2-19 testés via POST (10/10 OK) | B (ETU4632) a relu R8 ; tests conformes |
 | 2026-12-18 | T7 : tests du niveau 2 | 75d68d0 | N2-01 à N2-19 (19/19 OK) | Tests croisés du niveau 2, résultats conformes |
 
-## Difficultés rencontrées
+## Difficultes rencontrees
 
-(Un problème, la cause trouvée, la solution.)
+- Les dates impossibles sont difficiles a reperer
+- Les regles de remboursement changent selon le nombre de jours
+- J'ai teste les limites : 2, 3, 6 et 7 jours
+- J'ai reinitialise la base pour rejouer chaque test
 
 ## Apprentissages
 
-(Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
+- Le serveur doit verifier toutes les saisies
+- `trim` enleve les espaces du nom
+- `DateTime` aide a verifier les dates et les ecarts
+- `intdiv` garde les montants en Ariary entiers
+- Une requete preparee sert a lire et modifier la base
